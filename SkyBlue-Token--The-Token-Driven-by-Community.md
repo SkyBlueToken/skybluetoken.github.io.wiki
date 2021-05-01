@@ -9,7 +9,9 @@ We are a BSC Deflationary Coin whos end goal is to have the community decide eve
 When we built our token we really focused on creating tokenomics that will reward our community and allow for liquidty to always been at an ample supply. We decided upon this
 
 **10% tax on transactions**
+
 **5% goes to holders (Diamond Hands Win Here)**
+
 **5% is auto-locked in liquidity**
 
 **Developer Tokens**
