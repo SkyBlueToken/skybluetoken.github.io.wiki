@@ -42,7 +42,8 @@ Maximum Contribution: .5 BNB
 
 
 
-*## *10% tax on transactions**
+***
+*10% tax on transactions**
 
 **5% goes to holders (Diamond Hands Win Here)**
 
