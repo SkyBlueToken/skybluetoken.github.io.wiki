@@ -7,13 +7,15 @@ When we built our token we really focused on creating tokenomics that will rewar
 
 **Presale**
 
+* 22.5% of Supply
+* 45,000,000,000 for 1 BNB
 
-22.5% of Supply
-45,000,000,000 for 1 BNB
+
 
 Soft Cap: 25 BNB
 Hard Cap: 50 Bnb
 Maximum Contribution: .5 BNB
+
 
 60% will be LP Locked with DxSale
 
