@@ -22,14 +22,17 @@ Maximum Contribution: .5 BNB
 60% will be LP Locked with DxSale
 
 
+
 **Listing**
 
 61.86% of Total Supply
 
 
+
 **Dev Tokens Burned**
 
 10.64% of total supply
+
 
 
 **Marketing Account**
