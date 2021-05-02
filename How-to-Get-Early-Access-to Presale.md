@@ -1,4 +1,4 @@
-Telegram members will receive a 20 minute warning before the pre-sale goes live. Supplies are low and demand will be high.
+Telegram members will receive a 1 hour and then a 30 minute warning before the pre-sale goes live. Supplies are low and demand will be high.
 
 Soft Cap: 10 BNB
 
