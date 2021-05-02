@@ -42,6 +42,8 @@ Maximum Contribution: .5 BNB
 
 10.64% of total supply
 
+Burns that legitimately removed tokens from circulation, unlike many yield farms that burn newly minted tokens. Our tokens don’t have a new minting option either. Developers will have to participate in the fair launch with everyone else
+
 
 ***
 
@@ -54,17 +56,13 @@ Maximum Contribution: .5 BNB
 
 
 ***
-1**10% tax on transactions**
+**10% tax on transactions**
 
 **5% goes to holders (Diamond Hands Win Here)**
 
 **5% is auto-locked in liquidity**
 
-10,000,000,000,000 total supply
-
-Pre sale
 
 
-**Developer Tokens**
 
-All developer tokens will be burned. Burns that will legitimately remove tokens from circulation, unlike many yield farms that burn newly minted tokens. Our tokens don’t have a new minting option either. Developers will have to participate in the fair launch with everyone else
+
