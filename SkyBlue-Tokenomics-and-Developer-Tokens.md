@@ -3,6 +3,9 @@
 
 When we built our token we really focused on creating tokenomics that will reward our community and allow for liquidty to always been at an ample supply. We decided upon this
 
+***
+
+
 10,000,000,000,000 total supply
 
 **Presale**
@@ -22,17 +25,23 @@ Maximum Contribution: .5 BNB
 60% will be LP Locked with DxSale
 
 
+***
+
 
 **Listing**
 
 61.86% of Total Supply
 
 
+***
+
 
 **Dev Tokens Burned**
 
 10.64% of total supply
 
+
+***
 
 
 **Marketing Account**
