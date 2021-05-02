@@ -1,3 +1,5 @@
+![]({"A?":"A","a":5,"d":"B","h":"www.canva.com","c":"DAEdRK-comw","i":"GnpVqpfiRz4RkyGPXmkeXQ","b":1619915104787,"A":{"B":{"A":{"A":"MAEdRBsXWW4","B":1},"B":{"A":-6.0718725316916675,"B":-135.40358947701696,"D":1017.7473138686917,"C":712.4231197080841}},"C":"#ffffff"},"B":720,"C":600})
+
 Telegram members will receive a 1 hour and then a 30 minute warning before the pre-sale goes live. Supplies are low and demand will be high.
 
 Soft Cap: 10 BNB
