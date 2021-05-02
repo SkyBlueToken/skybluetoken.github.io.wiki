@@ -13,7 +13,9 @@ When we built our token we really focused on creating tokenomics that will rewar
 
 
 Soft Cap: 25 BNB
+
 Hard Cap: 50 Bnb
+
 Maximum Contribution: .5 BNB
 
 
@@ -21,12 +23,17 @@ Maximum Contribution: .5 BNB
 
 
 **Listing**
+
 61.86% of Total Supply
 
+
 **Dev Tokens Burned**
+
 10.64% of total supply
 
+
 **Marketing Account**
+
 5% of total supply
 
 
