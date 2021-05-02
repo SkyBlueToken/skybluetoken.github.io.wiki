@@ -3,10 +3,12 @@
 
 When we built our token we really focused on creating tokenomics that will reward our community and allow for liquidty to always been at an ample supply. We decided upon this
 
+10,000,000,000,000 total supply
+
 ***
 
 
-10,000,000,000,000 total supply
+
 
 **Presale**
 
