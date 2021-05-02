@@ -1,4 +1,4 @@
-
+Pre-sale will be on 5/3 6pm UTC
 
 Telegram members will receive a 1 hour and then a 30 minute warning before the pre-sale goes live. Supplies are low and demand will be high.
 
