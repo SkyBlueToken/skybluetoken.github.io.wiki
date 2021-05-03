@@ -21,7 +21,7 @@ Soft Cap: 25 BNB
 
 Hard Cap: 50 Bnb
 
-Maximum Contribution: .5 BNB
+Maximum Contribution: 1 BNB
 
 
 60% will be LP Locked with DxSale
