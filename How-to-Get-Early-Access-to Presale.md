@@ -6,7 +6,7 @@ Soft Cap: 10 BNB
 
 Hard Cap: 50 BNB
 
-Maximum Contribution: .5 BNB
+Maximum Contribution: 1 BNB
 
 
 **Early Access Club**
